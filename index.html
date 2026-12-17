@@ -4,8 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="White Technologies builds AI agents that take over the repetitive work — scheduling, paperwork, follow-ups, invoices — so your team can focus on the work that pays." />
-    <link rel="icon" href="data:," />
+    <meta name="description" content="White Technologies builds AI agents that take over the repetitive work, and private AI systems that run on-site in your building. Tri-Cities, Tennessee." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060e24'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='800' text-anchor='middle' fill='%23ff8a1e'%3EW%3C/text%3E%3C/svg%3E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="White Technologies" />
+    <meta property="og:description" content="AI agents that run the busywork, and private AI that stays in your building. Tri-Cities, Tennessee." />
+    <meta property="og:url" content="https://kj071996-code.github.io/white-technologies/" />
+    <meta property="og:image" content="https://kj071996-code.github.io/white-technologies/images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>White Technologies — Let an agent run the busywork.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -71,7 +77,9 @@
       .btn:hover { background: var(--cta-hover); }
       .btn-cta { min-width: 200px; height: 56px; }
       /* ---------- hero: the sentence is the layout ---------- */
-      .hero { padding: 64px 0 0; }
+      .hero { padding-top: 64px; }
+      .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin: 32px 0 0; }
+      .hero-actions a.link { font-weight: 700; text-underline-offset: 4px; }
       .hero h1 {
         font-size: clamp(44px, 9vw, 140px);
         line-height: 0.95; font-weight: 800; letter-spacing: -0.03em; margin: 0;
@@ -94,7 +102,7 @@
       }
       /* ---------- features: flat colour fields ---------- */
       .fields { margin-top: 160px; }
-      .field { position: relative; height: 76svh; }
+      .field { position: relative; height: 56svh; min-height: 380px; }
       .field-1 { background: var(--field-1); }
       .field-2 { background: var(--field-2); }
       .field-3 { background: var(--field-3); }
@@ -112,7 +120,7 @@
       .field.mirror .field-expl { right: auto; left: 32px; }
       @media (max-width: 640px) {
         .fields { margin-top: 80px; }
-        .field { height: 64svh; }
+        .field { height: 48svh; min-height: 320px; }
         .field-phrase { font-size: 13vw; left: 16px; bottom: 16px; }
         .field-expl { top: 16px; right: 16px; font-size: 16px; }
         .field.mirror .field-phrase { left: 16px; right: auto; text-align: left; }
@@ -237,7 +245,8 @@
         font-size: clamp(48px, 8vw, 120px); line-height: 1;
         font-weight: 800; letter-spacing: -0.03em; margin: 0;
       }
-      .footer-credits { font-size: 14px; line-height: 1.6; margin: 24px 0 0; }
+      .footer-credits { font-size: 12px; line-height: 1.6; margin: 24px 0 0; color: var(--soft); opacity: 0.8; }
+      .footer-credits a { color: inherit; }
       .footer-place { font-size: 16px; margin: 16px 0 0; }
       @media (max-width: 640px) { .footer { margin-top: 80px; } }
       /* ---------- motion: entrances only, content visible without JS ---------- */
@@ -274,8 +283,9 @@
     </nav>
 
     <header class="hero frame">
-      <h1 data-reveal>Let an agent run <span class="hero-slot"><img src="images/hero-inbox.jpg" alt="Stacked wire inbox trays full of papers on a desk, with headphones and a phone beside them" /></span> the busywork.</h1>
-      <p class="hero-support" data-reveal>You run the business. White Technologies builds AI agents that take over the repetitive work — scheduling, paperwork, follow-ups, invoices — so your team can focus on the work that pays.</p>
+      <h1 data-reveal>Let an agent run the busywork.</h1>
+      <p class="hero-support" data-reveal>You run the business. White Technologies builds AI agents that take over the repetitive work — scheduling, paperwork, follow-ups, invoices — so your team can focus on the work that pays. For businesses that need it, we also set up private AI that runs on-site in your building.</p>
+      <p class="hero-actions" data-reveal><a class="btn" href="tel:+14232925838">Book a free consult</a><a class="link" href="#private">See private AI &rarr;</a></p>
     </header>
 
     <section id="what" class="fields" aria-label="What it does">
@@ -338,7 +348,7 @@
         <img class="bg" src="images/panel-launch.jpg" alt="A person typing on a laptop at a desk with a phone and planner" loading="lazy" />
         <div class="how-scrim" aria-hidden="true"></div>
         <p class="how-verb">LAUNCH</p>
-        <p class="how-sent" data-reveal>We connect it to the tools you already use — phone, email, calendar, spreadsheets, and your business software. Most companies are up within days.</p>
+        <p class="how-sent" data-reveal>We connect it to the tools you already use — phone, email, calendar, spreadsheets, and your business software. Simple setups can be running within days.</p>
       </div>
       <div class="how-panel">
         <img class="bg" src="images/panel-save.jpg" alt="Two men at a desk doing paperwork in an old photograph" loading="lazy" />
@@ -352,7 +362,7 @@
       <div class="stats">
         <h2 class="stats-head" data-reveal><span class="line soft">The time</span><span class="line">it returns</span></h2>
         <div>
-          <div class="ledger-row" data-reveal><span class="ledger-num">6</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">areas an agent covers</span></div>
+          <div class="ledger-row" data-reveal><span class="ledger-num">4</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">kinds of busywork an agent covers</span></div>
           <div class="ledger-row" data-reveal><span class="ledger-num">1</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">flat monthly service</span></div>
           <div class="ledger-row" data-reveal><span class="ledger-num">0</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">new software to learn</span></div>
         </div>
@@ -412,9 +422,9 @@
       <div class="cta-row" data-reveal>
         <a class="btn btn-cta" href="tel:+14232925838">Book a free consult</a>
         <span class="cta-or">or</span>
-        <a class="btn btn-cta" href="mailto:Whitetechnologies96@gmail.com">Email us</a>
+        <a class="btn btn-cta" href="mailto:whitetechnologies96@gmail.com">Email us</a>
       </div>
-      <p class="cta-sub" data-reveal>No software to install, no setup to learn.</p>
+      <p class="cta-sub" data-reveal>Free consult. Plain answers about what AI can and can&#8217;t do for your business.</p>
     </section>
 
     <section id="contact" class="frame section-gap" aria-labelledby="contact-h">
@@ -429,14 +439,14 @@
           <p class="saved-note" id="saved-note" role="status" aria-live="polite"></p>
         </div>
       </div>
-      <p class="contact-ask" data-reveal>Want to talk it over? <a href="tel:+14232925838">Call 423-292-5838</a> or <a href="mailto:Whitetechnologies96@gmail.com">email Whitetechnologies96@gmail.com</a>.</p>
+      <p class="contact-ask" data-reveal>Want to talk it over? <a href="tel:+14232925838">Call 423-292-5838</a> or <a href="mailto:whitetechnologies96@gmail.com">email whitetechnologies96@gmail.com</a>.</p>
       <p class="contact-place" data-reveal>Tri-Cities, Tennessee</p>
     </section>
 
     <footer class="footer frame">
       <p class="footer-name">White Technologies</p>
-      <p class="footer-credits">Pictures: <a href="https://commons.wikimedia.org/wiki/File:Inbox_trays.jpg">&ldquo;Inbox trays&rdquo;</a> by Khairil Yusof, CC BY 2.0, via Wikimedia Commons; &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Thirty-six_File_U._S._Document_Cabinet,_with_sliding_shelf_in_center.jpg">Thirty-six File U. S. Document Cabinet, with sliding shelf in center</a>&rdquo; by Signed &ldquo;Higinbotham&rdquo;, public domain, via Wikimedia Commons; &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Two_men_at_desk_doing_paperwork_-_DPLA_-_df279bdca40ff3fa88689a4575bd93f4.jpg">Two men at desk doing paperwork</a>&rdquo; by Abdalian, Leon H., 1884-1967, public domain, via Wikimedia Commons; &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg">Focused individual working on a laptop at a desk with a planner and smartphone in a cozy indoor setting</a>&rdquo; by Shixart1985, CC BY 2.0, via Wikimedia Commons.</p>
-      <p class="footer-place">Tri-Cities, TN</p>
+      <p class="footer-credits">Pictures: &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Thirty-six_File_U._S._Document_Cabinet,_with_sliding_shelf_in_center.jpg">Thirty-six File U. S. Document Cabinet, with sliding shelf in center</a>&rdquo; by Signed &ldquo;Higinbotham&rdquo;, public domain, via Wikimedia Commons; &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Two_men_at_desk_doing_paperwork_-_DPLA_-_df279bdca40ff3fa88689a4575bd93f4.jpg">Two men at desk doing paperwork</a>&rdquo; by Abdalian, Leon H., 1884-1967, public domain, via Wikimedia Commons; &ldquo;<a href="https://commons.wikimedia.org/wiki/File:Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg">Focused individual working on a laptop at a desk with a planner and smartphone in a cozy indoor setting</a>&rdquo; by Shixart1985, CC BY 2.0, via Wikimedia Commons.</p>
+      <p class="footer-place">&copy; 2026 White Technologies &middot; Tri-Cities, TN</p>
     </footer>
 
     <script>
@@ -467,7 +477,7 @@
             "FN:White Technologies",
             "ORG:White Technologies",
             "TEL;TYPE=CELL:+1-423-292-5838",
-            "EMAIL:Whitetechnologies96@gmail.com",
+            "EMAIL:whitetechnologies96@gmail.com",
             "NOTE:AI agents for business efficiency — Tri-Cities\\, TN",
             "END:VCARD"
           ].join("\r\n");
@@ -498,7 +508,7 @@
             "FN:White Technologies",
             "ORG:White Technologies",
             "TEL;TYPE=CELL:+1-423-292-5838",
-            "EMAIL:Whitetechnologies96@gmail.com",
+            "EMAIL:whitetechnologies96@gmail.com",
             "NOTE:AI agents for business efficiency — Tri-Cities\\, TN",
             "END:VCARD"
           ].join("\r\n");
