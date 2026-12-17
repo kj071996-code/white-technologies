@@ -184,6 +184,8 @@
         text-align: right; font-variant-numeric: lining-nums tabular-nums;
       }
       .ledger-cap { font-size: 16px; }
+      .private-copy { font-size: 18px; line-height: 1.55; margin: 24px 0 0; max-width: 34ch; }
+      .private-copy + .private-copy { font-size: 16px; color: var(--soft); }
       @media (max-width: 640px) {
         .stats { grid-template-columns: 1fr; }
         .stats-head { font-size: 28px; }
@@ -262,6 +264,7 @@
       <a class="wordmark" href="#">White Technologies</a>
       <div class="nav-links">
         <a href="#what">What it does</a>
+        <a href="#private">Private AI</a>
         <a href="#demo">See it work</a>
         <a href="#how">How it works</a>
         <a href="#savings">Before &amp; after</a>
@@ -352,6 +355,21 @@
           <div class="ledger-row" data-reveal><span class="ledger-num">6</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">areas an agent covers</span></div>
           <div class="ledger-row" data-reveal><span class="ledger-num">1</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">flat monthly service</span></div>
           <div class="ledger-row" data-reveal><span class="ledger-num">0</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">new software to learn</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="private" class="frame section-gap" aria-labelledby="private-h">
+      <div class="stats">
+        <div>
+          <h2 class="stats-head" id="private-h" data-reveal><span class="line soft">Private AI,</span><span class="line">in your building.</span></h2>
+          <p class="private-copy" data-reveal>Your own AI system, running on a computer in your office. Ask it about your manuals, procedures and documents, or have it draft and summarize, and none of it leaves your building.</p>
+          <p class="private-copy" data-reveal>We spec the hardware, install it, load your documents, back it up and keep it maintained. It even keeps working when the internet goes down.</p>
+        </div>
+        <div>
+          <div class="ledger-row" data-reveal><span class="ledger-num">0</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">files sent to outside AI companies</span></div>
+          <div class="ledger-row" data-reveal><span class="ledger-num">1</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">computer on-site, owned by you</span></div>
+          <div class="ledger-row" data-reveal><span class="ledger-num">0</span><span class="ledger-dec" aria-hidden="true"></span><span class="ledger-cap">internet needed to keep it running</span></div>
         </div>
       </div>
     </section>
